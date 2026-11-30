@@ -3968,6 +3968,7 @@ export const articles: Record<string, Partial<Record<Locale, ArticleContent>>> =
         { k: 'Y aller', v: 'La gare Aix-en-Provence TGV est à 15&nbsp;min de la ville ; le centre se fait à pied, tout entier.' },
         { k: 'Quand venir', v: 'Printemps et début d’automne ; les marchés sont au mieux un matin clair de semaine.' },
         { k: 'Où dormir', v: '<b>Villa Gallici</b>, juste au-dessus du centre, pour les jardins et l’ombre.' },
+        { k: 'S’y installer', v: '<a href="/fr/provence/s-installer-a-aix-en-provence/">Quartiers, location et quotidien à Aix</a>' },
         { k: 'À lire ensuite', v: '<a href="/fr/provence/gordes-senanque/">Gordes et l’abbaye de Sénanque</a>' },
       ],
       relatedHeading: 'Encore un peu de <em>Sud</em>',
