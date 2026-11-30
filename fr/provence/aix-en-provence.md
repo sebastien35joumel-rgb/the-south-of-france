@@ -51,6 +51,10 @@ Où dormir
 
 **Villa Gallici**, juste au-dessus du centre, pour les jardins et l’ombre.
 
+S’y installer
+
+[Quartiers, location et quotidien à Aix](https://the-south-of-france.com/fr/provence/s-installer-a-aix-en-provence/)
+
 À lire ensuite
 
 [Gordes et l’abbaye de Sénanque](https://the-south-of-france.com/fr/provence/gordes-senanque/)
