@@ -35,6 +35,8 @@ A terrace still warm enough to sit out — the pleasure of the shoulder season.
 
 For warmth and colour, base yourself inland in **Provence** — the Luberon, the Alpilles, the vineyards around the Ventoux — where the autumn light is at its best. The **Côte d’Azur** stays mild and far quieter than in summer; **Nice**, **Menton** and the Riviera villages are a pleasure in October. Avoid only the very end of the month if you want reliably dry weather.
 
+October is also when the people who run the season catch their breath. After the summer rush, many hotels, restaurants and tourist offices along the coast move to shorter hours, and the staff who spent July and August answering visitors from all over the world turn to training. Languages are a frequent choice, and [an English course built for French tourism staff](https://www.myenglishflow.com/anglais-tourisme/) is one way to prepare for the next wave of foreign guests. For a traveller, the upshot is a welcome that is rarely rushed, and the occasional door that closes a little earlier.
+
 The Practical Carnet · Carnet pratique
 
 ### At a _glance_
