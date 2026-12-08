@@ -1,0 +1,94 @@
+---
+// Standalone long-form guide (what to do after a car accident in France, the
+// constat amiable explained for English speakers). Reuses the article.css gabarit.
+// noindex={false} so the page is index-ready even while the site is in sandbox.
+import Base from '../../../layouts/Base.astro';
+import Nav from '../../../components/Nav.astro';
+import Footer from '../../../components/Footer.astro';
+import '../../../styles/pages/article.css';
+import { SITE_URL, type Locale, type SectionKey } from '../../../i18n/config';
+
+const locale: Locale = 'en';
+const section: SectionKey = 'french-riviera';
+
+const title = 'Car Accident in the South of France? How the Constat Amiable Works';
+const description =
+  'A fender-bender on the Riviera? What to do at the scene, how to fill in the French constat amiable, the claim deadline and how fault affects your premium.';
+const canonicalUrl = SITE_URL + '/en/french-riviera/car-accident-france-constat-amiable/';
+
+const heroImg = '/images/articles/car-accident-france-constat-amiable/eze-moyenne-corniche.webp';
+const heroAlt =
+  'The stone arches of the Eze bridge carrying the Moyenne Corniche road through green hills above the Riviera';
+---
+<Base
+  locale={locale}
+  section={section}
+  title={title}
+  description={description}
+  noindex={false}
+  canonicalUrl={canonicalUrl}
+  alternates={[]}
+>
+  <Nav locale={locale} section={section} />
+
+  <header class="art-hero">
+    <img src={heroImg} alt={heroAlt} width="1600" height="1067" loading="eager" fetchpriority="high" />
+    <div class="veil"></div>
+    <span class="cap-credit">Photo: miketnorton, CC BY 2.0, via Wikimedia Commons.</span>
+    <div class="head">
+      <div class="wrap">
+        <div class="kicker">French Riviera · Living here</div>
+        <h1 class="didone">Car Accident in the South of France? <em>How the Constat Amiable Works</em></h1>
+        <p class="deck">{description}</p>
+      </div>
+    </div>
+  </header>
+
+  <article class="article">
+    <p class="lede">The roads of the South of France are a pleasure to drive and a challenge to share. The Moyenne Corniche narrows between rock and railing, roundabouts in Aix and Nice fill with scooters weaving in from every side, and in August the car parks of hilltop villages turn into slow-motion bumper cars. Sooner or later, many residents and long-stay visitors end up with a scraped wing or a dented bumper, and a stranger handing them a blue and yellow form they have never seen before.</p>
+    <p>That form is the <em>constat amiable</em>, and in France it is the heart of almost every minor road accident. Knowing how it works before you need it turns a stressful roadside moment into ten minutes of paperwork.</p>
+
+    <h2 class="didone">First things first: safety at the scene</h2>
+    <p>Whatever the damage, the order of priorities is the same. Switch on your hazard lights. Put on the high-visibility vest before stepping out of the car; every vehicle registered in France must carry one within reach of the driver, along with a warning triangle. Place the triangle behind the vehicles if it is safe to do so. On a motorway it often is not: get everyone behind the safety barrier and use the orange emergency telephones placed along the hard shoulder, which connect directly to the motorway operator and locate you automatically.</p>
+    <p>If anyone is hurt, call for help before anything else. The European emergency number <strong>112</strong> works everywhere and from any phone. In France you can also dial <strong>15</strong> for the medical emergency service, <strong>17</strong> for the police and <strong>18</strong> for the fire brigade. With injuries, the police will usually attend and write their own report. When there is only material damage, they generally do not come, and the drivers settle things between themselves with the constat.</p>
+
+    <h2 class="didone">What the constat amiable actually is</h2>
+    <p>The constat amiable is a joint accident report, signed by both drivers, that describes what happened. It does not decide who pays: it records the facts, and the insurers then apply agreed rules to work out responsibility. Despite its friendly name, it is not an admission of guilt and not a settlement.</p>
+    <p>The good news for English speakers is that the form is European. The same layout, with the same numbered boxes in the same places, exists in every EU language. An English version and a French version can be laid side by side and read line for line, which is why many expats keep a blank English copy in the glovebox next to the French one supplied by their insurer. Only one form is filled in for the accident, though, and each driver keeps one of the carbon copies.</p>
+
+    <h2 class="didone">Filling it in, box by box</h2>
+    <p>The form has a common section at the top, two columns for vehicle A and vehicle B, and a sketch area. Take your time.</p>
+    <ul>
+      <li><strong>Date, time and place.</strong> Be precise: the street name, the town, the direction of travel. On a country road, the nearest kilometre marker helps.</li>
+      <li><strong>Injuries and other damage.</strong> Tick whether anyone was injured, even slightly, and whether property other than the two vehicles was damaged.</li>
+      <li><strong>Witnesses.</strong> Note names and phone numbers. Passengers in your own car count for less than independent witnesses, but still note them.</li>
+      <li><strong>Drivers, vehicles and insurers.</strong> Each driver fills in their own column: identity, licence, registration, insurer and policy number. These details appear on the insurance certificate, which in France is now recorded in a national register rather than shown as a sticker on the windscreen.</li>
+      <li><strong>The circumstances.</strong> The central column lists seventeen situations, from "was parked" to "was changing lanes" or "was entering a roundabout". Each driver ticks the boxes that apply to their own vehicle, then writes the number of ticked boxes at the bottom. That number matters: it stops anyone adding a tick afterwards.</li>
+      <li><strong>The sketch.</strong> Draw the road layout, the position of both vehicles at the moment of impact, their direction and any road signs. Simple is fine; clear is essential.</li>
+      <li><strong>Observations.</strong> Each driver has a free box for remarks. If you disagree with the other driver's version, write it here, in English if you need to.</li>
+    </ul>
+    <p>Then both drivers sign. Once signed, the form must not be changed, and any addition made later by one side carries no weight. If the other driver refuses to fill in a constat, note their registration number, take photos and find witnesses: you can still declare the accident to your insurer on your own.</p>
+
+    <h2 class="didone">Three mistakes that cost money</h2>
+    <p><strong>Signing what you do not understand.</strong> If the other driver is pressing you, or the boxes they suggest do not match what happened, do not sign. Write your disagreement in the observations box, or fill in your own declaration later. A signed constat is very hard to undo.</p>
+    <p><strong>Forgetting the photos.</strong> Photograph both vehicles, the damage, their positions before they are moved, the road markings and the surroundings. These images support the sketch if the insurers disagree.</p>
+    <p><strong>Missing the deadline.</strong> Your policy sets the deadline for reporting a claim, and French insurance law does not allow it to be shorter than five working days. Send your copy of the constat to your insurer as soon as you can, ideally the same day, and keep proof of sending.</p>
+
+    <h2 class="didone">What happens after you send it</h2>
+    <p>For most accidents between two vehicles insured in France, the insurers use agreements between themselves to handle the claim quickly. In practice, your own insurer is your only contact: it assesses the damage, often through an approved expert or partner garage, pays for repairs according to your cover, and then settles the account with the other driver's insurer behind the scenes. The boxes ticked on the constat largely determine how responsibility is shared.</p>
+    <p>That sharing has a direct effect on your premium. French car insurance works with a bonus-malus coefficient that falls each year you drive without an at-fault claim. An accident for which you are fully responsible raises it by 25 percent at the next renewal; a shared responsibility raises it by half that. An accident in which you are not at fault does not affect it. This is one more reason to fill in the constat carefully, and why the <a class="inline" href="https://the-south-of-france.com/en/french-riviera/moving-to-the-south-of-france-paperwork/">paperwork you sort out when you move</a>, starting with the claims history from your previous insurer, is worth the effort.</p>
+
+    <h2 class="didone">Getting help in English</h2>
+    <p>The constat is designed to be simple, but the phone call that follows, the expert's report and the wording of your policy are all in French. This is where an insurer who explains things in your own language makes a real difference. Best French Insurance, a Generali agency in Cognac whose bilingual team has worked with English-speaking clients across France for more than twenty years, explains on its page about <a class="inline" href="https://best-french-insurance.com/insurance-services/french-vehicle-insurance/">French vehicle insurance</a> how its advisors guide clients through the accident report and the claim in English, and which types of cover exist, from the legal third-party minimum to comprehensive policies for family cars, imported vehicles or classic cars.</p>
+    <p>Whoever insures you, it is worth checking a few points before you need them: whether you have legal assistance cover, whether a replacement car is provided while yours is repaired, the amount of the excess, and whether breakdown assistance starts at your door or only beyond a certain distance from home.</p>
+
+    <h2 class="didone">Special cases</h2>
+    <p><strong>A rental car.</strong> Rental companies supply a constat with the car. Fill it in the same way, then call the rental company immediately: its own procedure and deadlines apply, and the excess you pay depends on the options taken at the counter.</p>
+    <p><strong>An uninsured driver or a hit-and-run.</strong> Report it to the police and keep the record of your complaint. France has a guarantee fund, the <em>Fonds de garantie des assurances obligatoires de dommages</em>, which can compensate victims when the person responsible is unknown or not insured, under conditions your insurer can explain.</p>
+
+    <h2 class="didone">Keep a kit in the glovebox</h2>
+    <p>Prepare once and forget about it: two blank constats, one in French and one in English, a pen that works, the vest and the triangle, a printed copy of your insurer's assistance number and, for long trips, a phone charger. Our <a class="inline" href="https://the-south-of-france.com/en/things-to-do/south-of-france-road-trip-practical-tips/">practical tips for a South of France road trip</a> cover the rest, from tolls to fuel stops. With that in place, a scrape on a narrow village street becomes what it should be: an annoyance, not a crisis.</p>
+  </article>
+
+  <Footer locale={locale} />
+</Base>
