@@ -27,6 +27,8 @@ Saint-Michel au-dessus du rivage — le parvis en galets noirs et blancs.
 
 L’air doux fit de Menton une ville de jardins, plantés par les Anglais et les Russes en hivernage et tenus encore. La **Serre de la Madone**, dessinée par Lawrence Johnston de Hidcote, étage des plantes rares au creux d’un vallon abrité ; le **Val Rahmeh** est un jardin botanique des tropiques ; le **jardin de la Fontana Rosa** fut le rêve d’Espagne en céramique de l’écrivain Blasco Ibáñez. Chacun est un petit monde, et leur saison est longue.
 
+Cette douceur a pourtant ses limites : en janvier, les après-midi tournent autour de 13 à 15 °C et la mer reste trop fraîche pour la plupart des baigneurs. Les hivernants d’aujourd’hui qui cherchent la vraie chaleur vont plus loin, souvent aux Antilles françaises, où la saison sèche, le carême, s’installe de janvier à avril et où l’on reste en France, sans passeport ni change. Pour préparer ce départ, un guide du [voyage en Guadeloupe, île par île](https://voyage-en-guadeloupe.com/) aide à répartir le séjour entre Basse-Terre, Grande-Terre et les îles voisines.
+
 ![Un jardin méditerranéen en terrasses au-dessus de la côte](https://images.unsplash.com/photo-1503696967350-ad1874122058?fm=jpg&q=76&w=2400&auto=format&fit=crop)
 
 Un jardin au-dessus de Menton — plantes rares sur des terrasses abritées, la mer au loin.
