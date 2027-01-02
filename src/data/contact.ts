@@ -22,13 +22,10 @@ export interface ContactForm {
   note: string;
 }
 
-// FormSubmit — the same no-backend service we use on our other sites.
-// No API key: the form simply POSTs to formsubmit.co/<email>. On the FIRST
-// real submission FormSubmit emails this address a one-time activation link;
-// click it once and the endpoint stays live for good. The address lives only
-// in the form's POST target — it is never shown to the reader.
+// 02/01/2027: FormSubmit is down. Forms now POST to our own relay on newp.fr,
+// which forwards each message to contact@newp.fr and keeps it for 90 days.
 export const FORMSUBMIT_EMAIL = 'contact@newp.fr';
-export const FORMSUBMIT_ACTION = `https://formsubmit.co/${FORMSUBMIT_EMAIL}`;
+export const FORMSUBMIT_ACTION = 'https://www.newp.fr/wp-json/newp/v1/relais';
 
 export interface ContactContent {
   title: string;
